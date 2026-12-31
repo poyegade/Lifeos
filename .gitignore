@@ -1,0 +1,28 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java and Maven
+target/
+*.class
+
+# Local databases
+data/
+*.mv.db
+*.trace.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
